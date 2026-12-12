@@ -5,7 +5,7 @@ A practical, provider-independent lab for AI-assisted software engineering. The 
 ## Engineering focus
 
 - Prompt and context engineering: clear task boundaries, structured output and untrusted input isolation.
-- AI workflow design: input â†’ model (manual or external) â†’ validation â†’ human review.
+- AI workflow design: input processing, model execution (manual or external), output validation, and human review.
 - Evaluation: schema checks, evidence grounding, expected classification and regression tests.
 - Reliability: reject fabricated evidence, malformed JSON, unsupported labels and extra fields.
 
