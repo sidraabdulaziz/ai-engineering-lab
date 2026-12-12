@@ -1,0 +1,1 @@
+{"category":"database","priority":"critical","summary":"Checkout is unavailable due to database connection timeouts.","evidence":"Database connections are timing out."}

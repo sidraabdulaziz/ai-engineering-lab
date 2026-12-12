@@ -1,0 +1,1 @@
+{"ticket":"Production checkout is unavailable for all customers. Database connections are timing out.","expected":{"category":"database","priority":"critical"}}
